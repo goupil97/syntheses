@@ -1,5 +1,5 @@
 (() => {
-  const BUILD_ID = "38055a346258f03e";
+  const BUILD_ID = "7dc47481b7c52e5c";
   const KEY_NAME = "quarto-lock:key:" + BUILD_ID;
 
   function rawKey() {
